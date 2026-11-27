@@ -110,7 +110,7 @@ and authentication mechanisms.
 
 A potential SQL injection weakness was reported
 in the patient portal authentication workflow.
-
+![Patient Portal](screenshots/07-patient-portal_sql.png)
 The reported finding indicates that improper handling
 of user-controlled input may compromise authentication.
 
