@@ -100,17 +100,17 @@ and authentication mechanisms.
 
 ### Screenshot – Hospital Homepage
 
-![Hospital Homepage](screenshots/01-homepage.png)
+![Hospital Homepage](screenshot/01-homepage.png)
 
 ### Screenshot – Patient Login Portal
 
-![Patient Portal](screenshots/02-patient-portal.png)
+![Patient Portal](screenshot/02-patient-portal.png)
 
 ## 1.3 SQL Injection Security Finding
 
 A potential SQL injection weakness was reported
 in the patient portal authentication workflow.
-![Patient Portal](screenshots/07-patient-portal_sql.png)
+![Patient Portal](screenshot/07-patient-portal_sql.png)
 The reported finding indicates that improper handling
 of user-controlled input may compromise authentication.
 
@@ -155,7 +155,7 @@ for confidential document downloads.
 
 ### Screenshot – Reports Dashboard
 
-![Reports Dashboard](screenshots/03-dashboard-redacted.png)
+![Reports Dashboard](screenshot/03-dashboard-redacted.png)
 
 ## 2.2 Security Observations
 
@@ -187,15 +187,15 @@ of document encryption.
 
 ### Report 1 – Security Assessment
 
-![Report 1 Assessment](screenshots/04-report1-redacted.png)
+![Report 1 Assessment](screenshot/04-report1-redacted.png)
 
 ### Report 2 – Security Assessment
 
-![Report 2 Assessment](screenshots/05-report2-redacted.png)
+![Report 2 Assessment](screenshot/05-report2-redacted.png)
 
 ### Report 3 – Security Assessment
 
-![Report 3 Assessment](screenshots/06-report3-redacted.png)
+![Report 3 Assessment](screenshot/06-report3-redacted.png)
 
 Recovered passwords, document hashes and confidential
 medical information are excluded from public documentation.
@@ -353,7 +353,7 @@ The final penetration testing report contains
 
 ### 📥 Project Report
 
-[View Penetration Testing Report](reports/Mediroza_Week4_Redacted.pdf)
+[View Penetration Testing Report](report/Mediroza_Week4_Krrish_Mukadam.pdf)
 
 ---
 
